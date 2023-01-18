@@ -2,6 +2,12 @@
 
 * 이모지 선택 제거
     * "시스템 설정 > 키보드 > (지구본) 키를 누를 때 실행할 동작" : off
+* 시리 끄기
+    * "시스템 설정 > Siri 및 Spotlight > Siri에게 요청하기" : off
+* Spotlight 정리
+    * "시스템 설정 > Siri 및 Spotlight > 검색결과" 불필요 대상 제거
+        * "계산기, 시스템 설정, 응용 프로그램, 폴더" : on
+
 
 ## 앱들
 
@@ -13,6 +19,8 @@
     > https://www.logitech.com/ko-kr/software/logi-options-plus.html
 * Spectacle - 화면 분할 - Move and resize windows with ease
     > https://www.spectacleapp.com/
+* Brother iPrint&Scan
+    > https://support.brother.com/g/b/downloadtop.aspx?c=kr&lang=ko&prod=dcpt520w_all
 
 
 ## 참고 사이트
