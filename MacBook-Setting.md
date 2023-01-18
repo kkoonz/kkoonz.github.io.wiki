@@ -1,5 +1,7 @@
 ## 설정
 
+MacOS Ventura 13.1 기준
+
 * 런치패드 단축키
     * "시스템 설정 > 키보드 > 키보드 단축키 > Launchpad 및 Doc > Launchpad 보기" : Option + Command + L
 * 이모지 선택 제거
