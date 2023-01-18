@@ -1,6 +1,12 @@
 ## 앱들
 
-* Spectacle - Move and resize windows with ease / 화면 분할
+* Chrome - 브라우저 - 결론은 역시 Chrome
+    > https://www.google.com/chrome/
+* VSCode - 에디터 - Code editing. Redefined.
+    > https://code.visualstudio.com/
+* Options+ - 로지텍 마우스 관리
+    > https://www.logitech.com/ko-kr/software/logi-options-plus.html
+* Spectacle - 화면 분할 - Move and resize windows with ease
     > https://www.spectacleapp.com/
 
 
