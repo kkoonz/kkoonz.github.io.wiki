@@ -1,6 +1,6 @@
 ## 앱들
 
-* Spectacle - 화면 분할
+* Spectacle - Move and resize windows with ease / 화면 분할
     > https://www.spectacleapp.com/
 
 
