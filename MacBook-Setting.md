@@ -31,7 +31,8 @@ MacOS Ventura 13.1 기준
     > https://www.spectacleapp.com/
 * Brother iPrint&Scan
     > https://support.brother.com/g/b/downloadtop.aspx?c=kr&lang=ko&prod=dcpt520w_all
-
+* Terminus - SSH Client
+    > https://apps.apple.com/kr/app/termius-ssh-sftp-client/id1176074088?mt=12
 
 ## 참고 사이트
 
