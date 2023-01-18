@@ -9,8 +9,9 @@ MacOS Ventura 13.1 기준
 * 시리 끄기
     * "시스템 설정 > Siri 및 Spotlight > Siri에게 요청하기" : off
 * Spotlight 정리
-    * "시스템 설정 > Siri 및 Spotlight > 검색결과" 불필요 대상 제거
+    * "시스템 설정 > Siri 및 Spotlight > 검색결과"
         * "계산기, 시스템 설정, 응용 프로그램, 폴더" : on
+        * 나머지 모두 off
 * 저전력 모드
     * "시스템 설정 > 배터리 > 저전력 모드" : 배터리 사용 시에만
 
