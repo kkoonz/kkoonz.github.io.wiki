@@ -33,7 +33,7 @@ MacOS Ventura 13.1 기준
     > https://support.brother.com/g/b/downloadtop.aspx?c=kr&lang=ko&prod=dcpt520w_all
 * Terminus - SSH Client
     > https://apps.apple.com/kr/app/termius-ssh-sftp-client/id1176074088?mt=12
-* BetterDisplay - 외장모니터 폰트 문제 해결 - [리뷰](https://www.itworld.co.kr/tags/34194/M1/216504)
+* BetterDisplay - 외장모니터 폰트 문제 해결 - [더미 리뷰](https://www.itworld.co.kr/tags/34194/M1/216504) [리뷰영상](http://www.enuri.com/knowcom/detail.jsp?kbno=2851054)
     > https://github.com/waydabber/BetterDisplay
 
 
