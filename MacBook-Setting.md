@@ -19,6 +19,10 @@ MacOS Ventura 13.1 기준
     * "보기 > 상태 막대 보기" 
 
 
+## 개발 환경
+
+* [개발환경 구축](/kkoonz/fullstack/wiki/MacOS-Development-Environment)
+
 ## 앱들
 
 * Chrome - 브라우저 - 결론은 역시 Chrome
