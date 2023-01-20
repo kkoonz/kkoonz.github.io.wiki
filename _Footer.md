@@ -1,0 +1,1 @@
+Copyrights 2022 kkoonz. All rights reserved.
