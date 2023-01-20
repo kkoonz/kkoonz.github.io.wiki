@@ -8,4 +8,5 @@
 
 ### 설치
 
-[Building and installing OpenCore](https://dortania.github.io/OpenCore-Legacy-Patcher/BUILD.html)
+* [Download and build macOS Installers](https://dortania.github.io/OpenCore-Legacy-Patcher/INSTALLER.html)
+* [Building and installing OpenCore](https://dortania.github.io/OpenCore-Legacy-Patcher/BUILD.html)
