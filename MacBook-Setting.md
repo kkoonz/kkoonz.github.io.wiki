@@ -6,6 +6,8 @@ MacOS Ventura 13.1 기준
     * "시스템 설정 > 키보드 > 키보드 단축키 > Launchpad 및 Doc > Launchpad 보기" : Option + Command + L
 * 이모지 선택 제거
     * "시스템 설정 > 키보드 > (지구본) 키를 누를 때 실행할 동작" : off
+* 트랙패드 제스쳐 추가
+    * "시스템 설정 > 트랙패드 > 추가 제스처 > 페이지 쓸어넘기기" : 두 손가락으로 좌우로 스크롤하기
 * 시리 끄기
     * "시스템 설정 > Siri 및 Spotlight > Siri에게 요청하기" : off
 * Spotlight 정리
