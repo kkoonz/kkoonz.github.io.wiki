@@ -27,22 +27,26 @@ MacOS Ventura 13.1 기준
 
 ## 앱들
 
-* Chrome - 브라우저 - 결론은 역시 Chrome
+* Chrome - 브라우저 - 결론은 역시 Chrome (Free)
     > https://www.google.com/chrome/
-* VSCode - 에디터 - Code editing. Redefined.
+* VSCode - 에디터 - Code editing. Redefined. (Free)
     > https://code.visualstudio.com/
-* Options+ - 로지텍 마우스 관리
+* Options+ - 로지텍 마우스 관리 (Free)
     > https://www.logitech.com/ko-kr/software/logi-options-plus.html
-* Spectacle - 화면 분할 - Move and resize windows with ease
+* Spectacle - 화면 분할 - Move and resize windows with ease (Free)
     > https://www.spectacleapp.com/
-* Brother iPrint&Scan
+* Brother iPrint&Scan (Free)
     > https://support.brother.com/g/b/downloadtop.aspx?c=kr&lang=ko&prod=dcpt520w_all
-* Terminus - SSH Client
+* Terminus - SSH Client (Paid)
     > https://apps.apple.com/kr/app/termius-ssh-sftp-client/id1176074088?mt=12
-* BetterDisplay - 외장모니터 폰트 문제 해결 - [더미리뷰](https://www.itworld.co.kr/tags/34194/M1/216504) [리뷰영상](http://www.enuri.com/knowcom/detail.jsp?kbno=2851054)
+* BetterDisplay - 외장모니터 폰트 문제 해결 - [더미리뷰](https://www.itworld.co.kr/tags/34194/M1/216504) [리뷰영상] (Paid)(http://www.enuri.com/knowcom/detail.jsp?kbno=2851054)
     > https://github.com/waydabber/BetterDisplay
-* Markdown Editor
+* Typora - Markdown Editor (Paid)
     > https://typora.io/
+* MarkText - Markdown Editor (Free)
+    > https://github.com/marktext/marktext
+* IINA - 동영상 플레이어 (Free)
+    > https://www.iina.io/
 
 ## 참고 사이트
 
