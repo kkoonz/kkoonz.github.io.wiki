@@ -5,25 +5,27 @@
 ### Utility
 
 * [Core Temp](https://www.alcpu.com/CoreTemp/)  
-CPU 온도 측정, 트레이 표시 가능
+Core Temp is a compact, no fuss, small footprint, yet powerful program to monitor processor temperature and other vital information.
 * [7-Zip](https://www.7-zip.org/)  
-파일 압축/해제
+7-Zip is a file archiver with a high compression ratio.
 * [Greenshot](https://getgreenshot.org/)  
-스크린 캡쳐
+Greenshot is a light-weight screenshot software tool for Windows
 * [Cobian Backup](https://www.cobiansoft.com/cobianbackup.html)  
-파일 백업
+Cobian Backup is a file-backup program that can be used to make automatic backups for your directories and files.
 * [Brother iPrint&Scan](https://www.brother.com/apps/ps/ko/index.htm)  
 프린터 및 올인원 PC용 드라이버 및 유틸리티 소프트웨어
 * [Logi Options+](https://www.logitech.com/ko-kr/software/logi-options-plus.html)
-로지텍 마우스 키보드 페어링 툴
+Logi Options+는 로지텍 기기를 보다 풍부하게 사용할 수 있게 해주는 강력하고 편리한 프로그램입니다.
+* [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)  
+Microsoft PowerToys is a set of utilities for power users to tune and streamline their Windows experience for greater productivity.
 
 ### Photo&Graphic
 
 * [Capture One](https://www.captureone.com/en)  
-DSLR RAW 현상 & 편집
+Powerful photo editing on desktop
 * Affinity Photo](https://affinity.serif.com/en-gb/photo/)  
-이미지 편집 프로그램
+The photo editor you’ve been dreaming of
 * Downloader Pro  
-DSLR 이미지 파일 복사
+A fast and simple tool to transfer images from your camera and store them on your PC.
 * [FastPictureViewer](http://www.fastpictureviewer.com/)
-DSLR RAW Viewer
+FastPictureViewer Pro, the fastest image viewer, EVER.
