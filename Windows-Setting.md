@@ -14,13 +14,16 @@ Greenshot is a light-weight screenshot software tool for Windows
 Cobian Backup is a file-backup program that can be used to make automatic backups for your directories and files.
 * [Brother iPrint&Scan](https://www.brother.com/apps/ps/ko/index.htm)  
 프린터 및 올인원 PC용 드라이버 및 유틸리티 소프트웨어
-* [Logi Options+](https://www.logitech.com/ko-kr/software/logi-options-plus.html)
+* [Logi Options+](https://www.logitech.com/ko-kr/software/logi-options-plus.html)  
 Logi Options+는 로지텍 기기를 보다 풍부하게 사용할 수 있게 해주는 강력하고 편리한 프로그램입니다.
 * [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)  
 Microsoft PowerToys is a set of utilities for power users to tune and streamline their Windows experience for greater productivity.
 * [Everything](https://www.voidtools.com/en-us/downloads/)  
 Locate files and folders by name instantly.
-
+* [MoneyManager](https://ko.realbyteapps.com/)  
+https://ko.realbyteapps.com/
+* [UpNote](https://getupnote.com/)  
+Stay focused and productive with a clean and clutter-free note space.
 
 ### Photo&Graphic
 
