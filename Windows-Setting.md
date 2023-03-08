@@ -12,5 +12,13 @@ CPU 온도 측정, 트레이 표시 가능
 스크린 캡쳐
 * [Cobian Backup](https://www.cobiansoft.com/cobianbackup.html)  
 파일 백업
+* [Brother iPrint&Scan](https://www.brother.com/apps/ps/ko/index.htm)  
+프린터 및 올인원 PC용 드라이버 및 유틸리티 소프트웨어
+
+### Graphic&Photo
+
+* Affinity Photo](https://affinity.serif.com/en-gb/photo/)  
+이미지 편집 프로그램
 * Downloader Pro  
 DSLR 이미지 파일 복사
+
