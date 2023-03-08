@@ -18,6 +18,9 @@ Cobian Backup is a file-backup program that can be used to make automatic backup
 Logi Options+는 로지텍 기기를 보다 풍부하게 사용할 수 있게 해주는 강력하고 편리한 프로그램입니다.
 * [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)  
 Microsoft PowerToys is a set of utilities for power users to tune and streamline their Windows experience for greater productivity.
+* [Everything](https://www.voidtools.com/en-us/downloads/)  
+Locate files and folders by name instantly.
+
 
 ### Photo&Graphic
 
@@ -29,3 +32,8 @@ The photo editor you’ve been dreaming of
 A fast and simple tool to transfer images from your camera and store them on your PC.
 * [FastPictureViewer](http://www.fastpictureviewer.com/)
 FastPictureViewer Pro, the fastest image viewer, EVER.
+
+### Audio
+
+* [FxSound](https://www.fxsound.com/)  
+Boost Volume, Bass and Sound Quality For Windows
