@@ -21,7 +21,7 @@ Microsoft PowerToys is a set of utilities for power users to tune and streamline
 * [Everything](https://www.voidtools.com/en-us/downloads/)  
 Locate files and folders by name instantly.
 * [MoneyManager](https://ko.realbyteapps.com/)  
-https://ko.realbyteapps.com/
+가계부를 작성하는 가장 편한 방법
 * [UpNote](https://getupnote.com/)  
 Stay focused and productive with a clean and clutter-free note space.
 * [Enpass](https://www.enpass.io/)  
