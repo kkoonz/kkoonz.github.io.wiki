@@ -31,7 +31,7 @@ Choose your own safest place to store passwords
 
 * [Capture One](https://www.captureone.com/en)  
 Powerful photo editing on desktop
-* Affinity Photo](https://affinity.serif.com/en-gb/photo/)  
+* [Affinity Photo](https://affinity.serif.com/en-gb/photo/)  
 The photo editor you’ve been dreaming of
 * Downloader Pro  
 A fast and simple tool to transfer images from your camera and store them on your PC.
