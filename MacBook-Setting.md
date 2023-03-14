@@ -29,6 +29,7 @@ MacOS Ventura 13.1 기준
     ``` shell
     $ defaults delete com.apple.dock autohide && defaults delete com.apple.dock autohide-delay && defaults delete com.apple.dock autohide-time-modifier && killall Dock
     ```
+    혹은 별도 [앱](https://dockey.publicspace.co/) 설치
 
 ## 개발 환경
 
