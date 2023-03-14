@@ -4,7 +4,7 @@ MacOS Ventura 13.1 기준
 
 * 런치패드 단축키
     * ~~"시스템 설정 > 키보드 > 키보드 단축키 > Launchpad 및 Doc > Launchpad 보기" : Option + Command + L~~
-    * [Globe + Shift + A] 가 기본 (Globe + A 는 Dock Show/Hide)
+    * [Globe + Shift + A] 가 기본 (Globe + A 는 Dock Show/Hide, 그런데 2번 눌러야 정상 동작. 원인은 모르겠음)
 * 이모지 선택 제거
     * "시스템 설정 > 키보드 > (지구본) 키를 누를 때 실행할 동작" : off
 * 트랙패드 제스쳐 추가
