@@ -57,6 +57,10 @@ MacOS Ventura 13.1 기준
     > https://github.com/marktext/marktext
 * IINA - 동영상 플레이어 (Free)
     > https://www.iina.io/
+* iterm2 - iTerm2 is a replacement for Terminal and the successor to iTerm.
+    > https://iterm2.com/index.html
+* Oh My Zsh - Oh My Zsh is a delightful, open source, community-driven framework for managing your Zsh configuration. 
+    > https://ohmyz.sh/
 
 ## 참고 사이트
 
