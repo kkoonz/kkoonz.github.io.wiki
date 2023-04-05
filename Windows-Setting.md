@@ -42,3 +42,10 @@ FastPictureViewer Pro, the fastest image viewer, EVER.
 
 * [FxSound](https://www.fxsound.com/)  
 Boost Volume, Bass and Sound Quality For Windows
+
+### Develop
+
+* [mRemoteNG](https://mremoteng.org/)  
+Multi-Remote Next Generation Connection Manager
+* [Anaconda](https://www.anaconda.com/)  
+Spin up awesome data science projects anytime, anywhere!
