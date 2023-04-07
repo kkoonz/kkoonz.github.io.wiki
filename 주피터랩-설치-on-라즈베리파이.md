@@ -26,6 +26,7 @@ $ python3
 설정파일 수정
 
 ```
+$ mkdir /home/kkoon/workspace
 $ vi ~/.jupyter/jupyter_lab_config.py
 ...
 c.NotebookApp.allow_origin='*'
@@ -63,8 +64,8 @@ $ sudo systemctl start jupyter.service #서비스 시작
 $ sudo systemctl enable jupyter.service #서비스 자동 실행 등록
 
 #참고
-$ sudo systemctl daemon-reload
-$ systemctl list-units --type=service
+$ sudo systemctl daemon-reload #데몬 재시작
+$ systemctl list-units --type=service #서비스 목록
 ```
 
 nginx 프록시 설정
