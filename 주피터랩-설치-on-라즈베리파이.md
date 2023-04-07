@@ -17,9 +17,9 @@ $ jupyter lab --generate-config
 $ python3
 >> from notebook.auth import passwd
 >> passwd()
->> Enter password: 웹에서 사용할 비밀번호 입력
->> Verify password: 비밀번호 확인
-'sha1:암호화된 비밀번호'
+>> Enter password: 
+>> Verify password: 
+'argon2:...'
 >> exit()
 ```
 
@@ -32,7 +32,7 @@ c.NotebookApp.allow_origin='*'
 c.NotebookApp.ip='0.0.0.0'
 c.NotebookApp.port=8888
 c.NotebookApp.open_browser=False
-c.NotebookApp.password = ''
+c.NotebookApp.password = 'argon2:...'
 c.NotebookApp.notebook_dir='/home/kkoon/workspace'
 ```
 
