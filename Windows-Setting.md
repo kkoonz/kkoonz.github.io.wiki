@@ -42,6 +42,8 @@ FastPictureViewer Pro, the fastest image viewer, EVER.
 
 * [FxSound](https://www.fxsound.com/)  
 Boost Volume, Bass and Sound Quality For Windows
+* [Dolby Access](https://www.microsoft.com/store/productId/9N0866FS04W8)  
+Hear stunning detail, precision, and realism in your games, movies, and shows with sound that flows all around you — even overhead and behind you.
 
 ### Develop
 
