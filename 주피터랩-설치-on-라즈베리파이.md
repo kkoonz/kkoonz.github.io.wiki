@@ -73,8 +73,8 @@ nginx 프록시 설정
 ```
 $ sudo vi /etc/nginx/sites-available/default
 server {
-		...
-		location /jupyter {
+        ...
+        location /jupyter {
                 proxy_pass http://localhost:8888/jupyter;
                 proxy_http_version 1.1;
                 proxy_set_header Upgrade $http_upgrade;
