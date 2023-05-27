@@ -6,6 +6,12 @@
 * 설치 프로그램
     > https://dortania.github.io/OpenCore-Legacy-Patcher/
 
+### 과정
+
+1. OpenCore Legacy Patcher 다운
+1. OCLP 실행 후 MacOS Installer 설치
+1. USB에 다운받은 이미지 복사
+
 ### 설치
 
 * [Download and build macOS Installers](https://dortania.github.io/OpenCore-Legacy-Patcher/INSTALLER.html)
