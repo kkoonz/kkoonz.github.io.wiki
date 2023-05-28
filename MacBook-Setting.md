@@ -33,6 +33,10 @@ MacOS Ventura 13.1 기준
 * CPU 모니터링 - "활성 상태 보기"
     * Dock 아이콘 - CPU 사용량 보기
     * https://support.apple.com/ko-kr/guide/activity-monitor/actmntr43452/mac
+* 알림창 버그 초기화
+    ``` shell
+    $ sfltool resetbtm
+    ````
 
 ## 개발 환경
 
