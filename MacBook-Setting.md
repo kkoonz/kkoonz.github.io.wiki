@@ -30,6 +30,9 @@ MacOS Ventura 13.1 기준
     $ defaults delete com.apple.dock autohide && defaults delete com.apple.dock autohide-delay && defaults delete com.apple.dock autohide-time-modifier && killall Dock
     ```
     혹은 별도 앱([Dockey](https://dockey.publicspace.co/)) 설치
+* CPU 모니터링 - "활성 상태 보기"
+    * Dock 아이콘 - CPU 사용량 보기
+    * https://support.apple.com/ko-kr/guide/activity-monitor/actmntr43452/mac
 
 ## 개발 환경
 
