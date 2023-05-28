@@ -9,7 +9,7 @@
 ### 과정
 
 1. OpenCore Legacy Patcher 다운
-1. OCLP 실행 후 MacOS Installer 설치
+1. OCLP 실행 후 MacOS Installer 설치 (iMac 2014 late는 13.1 까지만 설치됨, 이후 버전은 부팅 시 오류)
 1. USB에 다운받은 이미지 복사
 1. OCLP 세팅에서 타겟 모델 변경 (Model Identifier: iMac14,4)
 1. OpenCore Install to USB
