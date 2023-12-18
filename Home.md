@@ -8,4 +8,5 @@ Welcome to the kkoonz.github.io wiki!
 * [바로 쓰는 파이썬](/kkoonz/ReadyToUsePython/wiki)
 * [[주피터랩 설치 on 라즈베리파이]]
 * [[Raspberry Pi OS]]
+* [라즈베리파이 맛집 투어(w/ 웹서비스)](https://wikidocs.net/book/12385) on 위키독스
 * [[북마크]]
