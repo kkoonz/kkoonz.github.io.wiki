@@ -23,7 +23,7 @@ MacOS Ventura 13.1 기준
 * [Dock 표시 속도 변경](https://macnews.tistory.com/3068)  
     바로 뜨게 변경
     ``` shell
-    $ defaults write com.apple.dock autohide -bool true && defaults write com.apple.dock autohide-delay -float 0.3 && defaults write com.apple.dock autohide-time-modifier -float 0 && killall Dock
+    $ defaults write com.apple.dock autohide -bool true && defaults write com.apple.dock autohide-delay -float 0 && defaults write com.apple.dock autohide-time-modifier -float 0 && killall Dock
     ```
     원복
     ``` shell
