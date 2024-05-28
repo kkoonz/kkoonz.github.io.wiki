@@ -52,6 +52,7 @@ MacOS Ventura 13.1 기준
     > https://code.visualstudio.com/
 * Options+ - 로지텍 마우스 관리 (Free)
     > https://www.logitech.com/ko-kr/software/logi-options-plus.html
+    > https://prosupport.logi.com/hc/en-us/articles/10991109278871-Logitech-Options-Offline-Installer
 * ~~Spectacle(deprecated) - 화면 분할 - Move and resize windows with ease (Free)~~
     > https://www.spectacleapp.com/
 * Rectangle - 화면 분할 - Move and resize windows in macOS using keyboard shortcuts or snap areas
