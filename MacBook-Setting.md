@@ -50,8 +50,8 @@ MacOS Ventura 13.1 기준
     > https://code.visualstudio.com/
 * Options+ - 로지텍 마우스 관리 (Free)
     > https://www.logitech.com/ko-kr/software/logi-options-plus.html
-* Spectacle(deprecated) - 화면 분할 - Move and resize windows with ease (Free)
-    > https://www.spectacleapp.com/
+* ~~Spectacle(deprecated) - 화면 분할 - Move and resize windows with ease (Free)
+    > https://www.spectacleapp.com/~~
 * Rectangle - 화면 분할 - Move and resize windows in macOS using keyboard shortcuts or snap areas
     > https://rectangleapp.com/
 * Brother iPrint&Scan (Free)
