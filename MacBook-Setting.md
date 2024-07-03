@@ -41,6 +41,8 @@ MacOS Ventura 13.1 기준
     ``` shell
     $ sfltool resetbtm
     ````
+* 메뉴 바 아이콘 숨기기
+    * https://github.com/dwarvesf/hidden
 
 ## 개발 환경
 
