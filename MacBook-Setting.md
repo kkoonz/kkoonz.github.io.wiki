@@ -42,7 +42,10 @@ MacOS Ventura 13.1 기준
     $ sfltool resetbtm
     ````
 * 메뉴 바 아이콘 숨기기
+    * Hidden Bar 나 Dozer 애플리케이션 설치로 해결
     * https://github.com/dwarvesf/hidden
+* 한글 마지막 글자 씹히는 문제 해결
+    * 키보드 > 텍스트 입력 > 입력소스 > 편집 > 맞춤법자동수정: 해제
 
 ## 개발 환경
 
