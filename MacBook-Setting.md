@@ -46,6 +46,12 @@ MacOS Ventura 13.1 기준
     * https://github.com/dwarvesf/hidden
 * 한글 마지막 글자 씹히는 문제 해결
     * 키보드 > 텍스트 입력 > 입력소스 > 편집 > 맞춤법자동수정: 해제
+* 한글 전환 단축키 변경
+    * Caps lock 변경이 VMWare 내에서 오동작하는 경우가 많아 Windows 와 동일하게 Shift+Space 로 변경
+        * ~/Library/Preferences/com.apple.symbolichotkeys.plist 파일 오픈 (Xcode or BBEdit 로 열 수 있음)
+        * <key>61</key> 하위 값 중 <integer>1048576</integer> -> <integer>131072</integer> 로 변경
+        * OS 재부팅
+    * https://macnews.tistory.com/3736
 
 ## 개발 환경
 
