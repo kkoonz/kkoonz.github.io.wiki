@@ -46,6 +46,8 @@ Hear stunning detail, precision, and realism in your games, movies, and shows wi
 
 ### Develop
 
+* [MobaXterm](https://mobaxterm.mobatek.net/)  
+Enhanced terminal for Windows with X11 server, tabbed SSH client, network tools and much more
 * [mRemoteNG](https://mremoteng.org/)  
 Multi-Remote Next Generation Connection Manager
 * [Anaconda](https://www.anaconda.com/)  
