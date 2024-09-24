@@ -28,6 +28,8 @@ Stay focused and productive with a clean and clutter-free note space.
 Choose your own safest place to store passwords
 * [clavier+](https://gryder.org/software/clavier-plus/)  
 Clavier simply is the French word for keyboard. Note the incredible originality of this name, and the amount of creativity deployed to find it!
+* [Sizer](https://www.brianapps.net/sizer4/)  
+Sizer is a freeware utility that allows you to resize any window to an exact, predefined size. 
 
 ### Photo&Graphic
 
