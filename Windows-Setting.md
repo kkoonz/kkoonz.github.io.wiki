@@ -26,6 +26,8 @@ Locate files and folders by name instantly.
 Stay focused and productive with a clean and clutter-free note space.
 * [Enpass](https://www.enpass.io/)  
 Choose your own safest place to store passwords
+* clavier+ (https://gryder.org/software/clavier-plus/)
+Clavier simply is the French word for keyboard. Note the incredible originality of this name, and the amount of creativity deployed to find it!
 
 ### Photo&Graphic
 
