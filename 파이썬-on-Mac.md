@@ -20,6 +20,7 @@ pyenv는 macOS 내에서 여러 버전의 파이썬을 설치하고 관리할 �
 $ brew install openssl readline sqlite3 xz zlib
 $ brew install pyenv
 $ brew install pyenv-virtualenv
+$ pyenv init
 ```
 
 ## python 설치
