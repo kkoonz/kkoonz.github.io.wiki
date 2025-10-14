@@ -14,15 +14,18 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 
 pyenv는 macOS 내에서 여러 버전의 파이썬을 설치하고 관리할 수 있도록 돕는 프로그램입니다.
 
-설치과정 참고: https://velog.io/@todaybow/pyenvpyenv-virtualenv
+참고: https://velog.io/@todaybow/pyenvpyenv-virtualenv
 
 ```
 $ brew install openssl readline sqlite3 xz zlib
 $ brew install pyenv
-$ brew install pyenv-virtualenv\
+$ brew install pyenv-virtualenv
 ```
 
 pyenv 설정 추가
+
+참고: https://github.com/pyenv/pyenv
+
 ```
 echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
 echo '[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
