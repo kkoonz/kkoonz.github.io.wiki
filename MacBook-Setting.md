@@ -73,6 +73,8 @@ MacOS Ventura 13.1 기준
 * Rectangle - 화면 분할 - Move and resize windows in macOS using keyboard shortcuts or snap areas
     > https://rectangleapp.com/
 * Brother iPrint&Scan (Free)
+    > https://apps.apple.com/kr/app/brother-iprint-scan/id1193539993?mt=12
+Brother iPrint&Scan
     > https://support.brother.com/g/b/downloadtop.aspx?c=kr&lang=ko&prod=dcpt520w_all
 * Terminus - SSH Client (Paid)
     > https://apps.apple.com/kr/app/termius-ssh-sftp-client/id1176074088?mt=12
