@@ -31,6 +31,8 @@ update: 2026-07-04
 
 * ChatGPT
 * Claude
+* Omnissa Horizon Client
+  * https://customerconnect.omnissa.com/downloads/info/slug/virtual_desktop_and_apps/omnissa_horizon_clients/8
 * Elgfato Stream Deck
   * https://www.elgato.com/ww/en/s/downloads
 * Brother iPrint&Scan
@@ -39,8 +41,6 @@ update: 2026-07-04
   * https://www.nikc.nikon.com/product/software/NX_Studio
 * Fuji Raw Studio
   * TBD
-* Omnissa Horizon Client
-  * https://customerconnect.omnissa.com/downloads/info/slug/virtual_desktop_and_apps/omnissa_horizon_clients/8
 * Pixelmator Pro
   * https://apps.apple.com/kr/app/pixelmator-pro/id1289583905?mt=12
 * EnPass
