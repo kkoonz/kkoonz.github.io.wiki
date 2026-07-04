@@ -1,10 +1,10 @@
-Welcome to the kkoonz.github.io wiki!
+# Index
 
-# (2026.7.6.) 하루에 끝내는 AI 코딩 기반 웹앱 개발
+## (2026.7.6.) 하루에 끝내는 AI 코딩 기반 웹앱 개발
 
 * [[참고 자료]]
 
-# Links
+## Links
 
 * [Fullstack Web Development: Hello World!](/kkoonz/fullstack/wiki)
 * [[Windows Setting]]
