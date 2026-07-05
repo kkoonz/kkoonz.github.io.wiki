@@ -2,13 +2,14 @@
 
 ## (2026.7.6.) 하루에 끝내는 AI 코딩 기반 웹앱 개발
 
-* [[설문지]]
-* [[수업자료]]
+* [설문지](https://forms.gle/ynVFsi9rRmhSnpAk8)
+* [수업자료](https://kkoonz.github.io/courses/vibe-coding/Slides.html)
+* [수업자료 PDF](https://kkoonz.github.io/courses/vibe-coding/Slides.pdf)
 * [[참고]]
 
 ## Links
 
-* [[MacBook Setting]]
+* [[MacBook Settings]]
 * [[북마크]]
 
 ## Archive
