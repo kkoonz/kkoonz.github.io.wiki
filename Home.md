@@ -5,6 +5,7 @@
 * [설문지](https://forms.gle/ynVFsi9rRmhSnpAk8)
 * [수업자료](https://kkoonz.github.io/courses/vibe-coding/Slides.html)
 * [수업자료 PDF](https://kkoonz.github.io/courses/vibe-coding/Slides.pdf)
+* [임시](https://kkoonz.github.io/courses/vibe-coding/ds.txt)
 * [[참고]]
 
 ## Links
