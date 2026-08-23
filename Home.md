@@ -3,6 +3,13 @@
 ## (2026.8.24.) 하루에 끝내는 AI 코딩 기반 웹앱 개발
 
 * [설문지](https://forms.gle/zVb1HZfBKZo21god7)
+* https://github.com/kkoonz/vibe-coding.git
+  * [01_기본_환경설정](https://kkoonz.github.io/courses/vibe-coding-v2/01_기본_환경설정.pdf)
+  * [02_회의록앱](https://kkoonz.github.io/courses/vibe-coding-v2/02_회의록앱.pdf)
+  * [02_회의록대화](https://kkoonz.github.io/courses/vibe-coding-v2/02_회의록대화.txt)
+  * [03_이미지앱](https://kkoonz.github.io/courses/vibe-coding-v2/03_이미지앱.pdf)
+  * [04_활용사례](https://kkoonz.github.io/courses/vibe-coding-v2/04_활용사례.pdf)
+  * [skills.zip](https://kkoonz.github.io/courses/vibe-coding-v2/skills.zip)
 
 ## (2026.7.6.) 하루에 끝내는 AI 코딩 기반 웹앱 개발
 
