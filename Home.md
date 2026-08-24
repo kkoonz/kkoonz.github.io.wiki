@@ -10,7 +10,7 @@
   * [03_이미지앱](https://kkoonz.github.io/courses/vibe-coding-v2/03_이미지앱.pdf)
   * [04_활용사례](https://kkoonz.github.io/courses/vibe-coding-v2/04_활용사례.pdf)
   * [skills.zip](https://kkoonz.github.io/courses/vibe-coding-v2/skills.zip)
-
+  * [helper.exe](https://confluence.hmg-corp.io/spaces/tech2424/pages/1768580368/%EC%9B%90%ED%81%B4%EB%A6%AD%EC%84%A4%EC%B9%98+Claude+Code+Setup+Helper+%E2%80%94+%EC%9B%90%ED%81%B4%EB%A6%AD+%EC%84%A4%EC%B9%98+%EB%A7%88%EB%B2%95%EC%82%AC+031)
 ## (2026.7.6.) 하루에 끝내는 AI 코딩 기반 웹앱 개발
 
 * [수업자료](https://kkoonz.github.io/courses/vibe-coding/Slides.html_)
